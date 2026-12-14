@@ -1,0 +1,13 @@
+Power/Current Anomaly Monitor
+=============================
+
+   +-----------------+     +-------------------+     +------------------+
+   | ACS712 (analog) | --> |      ESP32        | --> | Alert -> Cloud   |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
